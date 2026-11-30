@@ -1,4 +1,4 @@
-![Dar Al-Mithaq gold Covenant Join](./mithaq-praxis-banner.png)
+![Dar Al-Mithaq gold Covenant Join](https://raw.githubusercontent.com/daralmithaq/daralmithaq/e3cb3218f1ef24f00509df21ef6a9ff750c2eb89/mithaq-praxis-banner.png)
 
 **Dar Al-Mithaq** brings our writing, publishing, and software work together.
 
