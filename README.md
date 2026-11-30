@@ -1,9 +1,10 @@
-![Mithaq Praxis — Writing, publishing, and software](./mithaq-praxis-banner.png)
+![Dar Al-Mithaq gold Covenant Join](./mithaq-praxis-banner.png)
 
-**Turning serious thought into useful practice.**
+**Dar Al-Mithaq** brings our writing, publishing, and software work together.
 
-Human-led. AI-assisted.
+- **Mithaq Praxis** · Our website, socials, and public work.
+- **Dar Al-Mithaq Press** · Our publishing imprint for books and editions.
+
+[Professional Network](https://www.linkedin.com/in/floratavu/) · [Papers & Articles](https://mithaqpraxis.com/blog/) · [Support The Work](https://ko-fi.com/daralmithaq)
 
 **29 private repositories** · as of 30 November 2026
-
-[Website](https://mithaqpraxis.com/) · [Ko-fi](https://ko-fi.com/daralmithaq)
